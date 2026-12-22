@@ -73,7 +73,9 @@
     ],
     "x": "https://x.com/yagiri_No1?t=UpmBv5WPAP9sbSgGeiCMSg&s=09",
     "icon": "icons/やぎり.jpg",
-    "subscribers": 68700
+    "subscribers": 68700,
+    "rec": "o4yQSCSr-TM",
+    "recTitle": "【コラボ】大人数で鬼ごっこバトルしたらカオスすぎたww【Minecraft/マイクラ】"
   },
   {
     "id": "9",
@@ -88,19 +90,10 @@
   {
     "id": "10",
     "name": "式神ありす",
-    "youtube": [
-      {
-        "url": "https://www.youtube.com/@ShikigamiAlice-Minecraft",
-        "label": "マイクラ"
-      },
-      {
-        "url": "https://www.youtube.com/@式神ありす",
-        "label": "マリカ"
-      }
-    ],
+    "youtube": "https://www.youtube.com/@式神ありす",
     "x": "https://x.com/Shikigami_Alice",
     "icon": "icons/式神ありす.jpg",
-    "subscribers": 202000,
+    "subscribers": 31900,
     "rec": "XJ9LyyULgA4",
     "recTitle": "【Memories of MK8DX】Memorial Montage #3 HEADSTART 2019 - HEUX【マリオカート8DX/マリオカート8デラックス】"
   },
@@ -152,16 +145,6 @@
     "x": "https://x.com/KamiyueOden",
     "icon": "icons/神故おでん.jpg",
     "subscribers": 20800
-  },
-  {
-    "id": "17",
-    "name": "九ミカ",
-    "youtube": "https://www.youtube.com/@%E4%B9%9D%E3%83%9F%E3%82%AB",
-    "x": "https://x.com/1ziKu_Mika",
-    "icon": "icons/九ミカ.jpg",
-    "subscribers": 18000,
-    "rec": "RfOB-cgZKvY",
-    "recTitle": "VTuberやめてみた❣️💦"
   },
   {
     "id": "18",
@@ -231,8 +214,8 @@
     "x": "https://x.com/GryseldaPfannku",
     "icon": "icons/グリゼルダ・フォン・プファンクーヘン.jpg",
     "subscribers": 9620,
-    "rec": "1yz08BJrAxY",
-    "recTitle": "【ティザーPV】新人怪盗Vtuber🌟グリゼルダ・フォン・プファンクーヘンですっ！【TeaserPV】"
+    "rec": "FW2MRSuSMGg",
+    "recTitle": "セダム - Sincere／グリゼルダ・フォン・プファンクーヘン(cover) 「HUNDRED LINE -最終防衛学園-」劇中歌"
   },
   {
     "id": "25",
@@ -250,7 +233,7 @@
     "youtube": "https://www.youtube.com/@しゅるくん",
     "x": "https://x.com/syurukungo",
     "icon": "icons/しゅるくん.jpg",
-    "subscribers": 53300,
+    "subscribers": 53200,
     "rec": "xayuEFWK5ZQ",
     "recTitle": "いろんな人のボイスを聞いて限界化するしゅるくん 【 GTA5 / #らんどぶいっ！/しゅるくん/白百合リリィ/朝ノ瑠璃/稲守サクヤ/月深ツキ/たみー】"
   },
@@ -279,8 +262,8 @@
     "x": "https://x.com/Reto_buki",
     "icon": "icons/れとぶき.jpg",
     "subscribers": 16100,
-    "rec": "Mou1YIW8ync",
-    "recTitle": "【あいうえおんがく♬ / GReeeeN】歌ってみた"
+    "rec": "8u-pzXJRQrY",
+    "recTitle": "【マイクラ】サンタさんになってプレゼントを配りまくれ！2チームで対決⚡"
   },
   {
     "id": "30",
@@ -336,7 +319,9 @@
     ],
     "icon": "icons/やまぐちけい.jpg",
     "iconUrlSource": "https://www.youtube.com/@Keiyy_y",
-    "subscribers": 7850
+    "subscribers": 7860,
+    "rec": "VFEDPf4Ld10",
+    "recTitle": "【ProjectWinter】前編--疑うことしかできない雪山人狼【NGC】"
   },
   {
     "id": "35",
@@ -360,8 +345,8 @@
     "x": "https://x.com/kakisan116",
     "icon": "icons/kaki.jpg",
     "subscribers": 443000,
-    "rec": "dK38a-Q_4Pc",
-    "recTitle": "【総集編】天国と地獄まとめ①"
+    "rec": "Q5Hze-JsXZQ",
+    "recTitle": "【一気見】天国と地獄1～100まとめ 【マイクラ総集編】"
   },
   {
     "id": "運営",

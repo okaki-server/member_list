@@ -93,7 +93,8 @@ async function main() {
   const nameToId = new Map();
   console.log('🔍 チャンネルID解決中...');
   for (const m of members) {
-    const cid = await resolveChannelId(m.youtube);
+    const ytUrl = Array.isArray(m.youtube) ? m.youtube[0] : m.youtube;
+    const cid = await resolveChannelId(ytUrl);
     if (cid) nameToId.set(m.name, cid);
   }
 
